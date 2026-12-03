@@ -1,4 +1,4 @@
-% Script: BTCS vs COMSOL vs Experiment Thermal Simulation 
+% BTCS_Pseudo3D_LateralLoss_Model
 clc; 
 clear; 
 close all;
@@ -70,9 +70,9 @@ end
 
 %% 3. Load Data
 % Skip header (8 lines) for simulation files
-data_peltier      = dlmread('peltier_data.txt',      '', 8, 0);
-data_fluid_comsol = dlmread('1d1.txt',                '', 8, 0);
-data_exp          = load('fluid_exp.txt');
+data_peltier      = dlmread('Exp_Peltier_Boundary_Temp.txt', '', 8, 0);
+data_fluid_comsol = dlmread('FEM_1D_Reference_Temp.txt',     '', 8, 0);
+data_exp          = load('Exp_Chamber_Fluid_Temp.txt');
 
 time           = data_peltier(:,1);        % [s]
 T_bottom_vec   = data_peltier(:,2);        % [K]
