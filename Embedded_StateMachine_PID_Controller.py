@@ -1,4 +1,4 @@
-# Adaptive_PID_Tuning_Final.py
+# Embedded_StateMachine_PID_Controller
 import time
 import board
 import digitalio
