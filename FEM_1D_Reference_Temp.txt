@@ -1,5 +1,4 @@
 % Model:              1D_new.mph
-% Version:            COMSOL 6.2.0.339
 % Date:               Aug 19 2025, 17:08
 % Table:              Table 1 - Point Evaluation 1
 % Time (s)               Temperature (degC), Point: 3
